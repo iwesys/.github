@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Intellectual Work Environment</title>
+  <desc id="description">An IDE for thinking, with AI agents beside you</desc>
+  <rect width="1200" height="300" rx="18" fill="#26343b"/>
+  <rect x="72" y="62" width="72" height="6" rx="3" fill="#d8a26a"/>
+  <text x="72" y="137" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="48" font-weight="650" letter-spacing="-1">Intellectual Work Environment</text>
+  <text x="72" y="190" fill="#e8edef" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26">An IDE for thinking, with AI agents beside you</text>
+  <text x="72" y="239" fill="#d8a26a" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" letter-spacing="2">OPEN  ·  WORK  ·  CLOSE</text>
+  <circle cx="1020" cy="150" r="78" fill="none" stroke="#5c7079" stroke-width="3"/>
+  <circle cx="1020" cy="72" r="17" fill="#d8a26a"/>
+  <circle cx="1088" cy="189" r="17" fill="#e8edef"/>
+  <circle cx="952" cy="189" r="17" fill="#e8edef"/>
+  <circle cx="1020" cy="150" r="8" fill="#d8a26a"/>
+</svg>

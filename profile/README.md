@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/iwesys/.github/main/profile/banner.svg" alt="Intellectual Work Environment: an IDE for thinking, with AI agents beside you" width="100%">
+
 # IWE — Intellectual Work Environment
 
 **An IDE for thinking.** Just as an IDE unifies editor, compiler, and debugger for a programmer, IWE unifies knowledge, planning, and AI agents into one environment for intellectual work.
@@ -30,7 +32,7 @@ A useful AI is assembled from **six types of information — and four of them ex
 | 5 | **Your formalized knowledge base** — your personal Pack: your domain, your distinctions, your rules | Only you can build it |
 | 6 | **Your decision chronicle** — the working practice that can't be formalized | Only you, through practice itself |
 
-The vendor sells you rows 1–2. Rows 3–6 can't be bought — they accumulate in your environment as you work. That accumulated structure is what makes *your* AI useful, and it compounds every session.
+Row 1 comes from the AI vendor and row 2 from an open corpus. Rows 3–6 can't be bought — they accumulate in your environment as you work. That accumulated structure is what makes *your* AI useful, and it compounds every session.
 
 </details>
 
@@ -46,10 +48,10 @@ This is not a course platform. The same session that **ships your result** also 
 
 ### Start here
 
-⭐ **[iwesys/IWE](https://github.com/iwesys/IWE)** — the template distribution. Get the template and make it yours: protocols, AI-agent roles, memory, and knowledge formalization on top of Claude Code — or any AI agent that can read files in a repository.
+⭐ **[iwesys/IWE](https://github.com/iwesys/IWE)** — the template distribution. Get the template and make it yours: protocols, AI-agent roles, memory, and knowledge formalization for Claude Code, Codex, Kimi Code, and Hermes.
 
-**[iwesys/guide-kit](https://github.com/iwesys/guide-kit)** — the guide engine, standalone. Bring your own notes and your own AI assistant (any vendor, or a local model) and get a personal development guide — no account, no cloud, nothing leaves your machine. The same engine also runs the guide inside the hosted platform and the IWE template above.
+**[iwesys/guide-kit](https://github.com/iwesys/guide-kit)** — the guide engine, standalone. Bring your own notes and your own AI assistant (any vendor, or a local model) and get a personal development guide. No account is needed; with a local model, nothing leaves your machine. The same engine also runs the guide inside the hosted platform and the IWE template above.
 
-**[iwesys/growth-traits-lab](https://github.com/iwesys/growth-traits-lab)** — the research lab, independent of the platform team. Studies which characteristics — general and craft-specific — actually drive development, and what grows them. Open pre-registration, cohort forming now.
+**[growth-traits-lab](https://github.com/TserenTserenov/growth-traits-lab)** — the research lab, independent of the platform team. Studies which characteristics — general and craft-specific — actually drive development, and what grows them. Open pre-registration, cohort forming now.
 
 <sub>MIT-licensed · in active development</sub>
